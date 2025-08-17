@@ -1,0 +1,36 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+main
+*.out
+
+# Build directories
+/build
+/bin
+/obj
+
+# Logs
+*.log
+
+# Dependency directories
+vendor/
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.swp
+
+# Environment files
+.env
+*.env
+
+# Docker files
+.dockerignore
+docker-compose.override.yml
+
+# OS-specific stuff
+.DS_Store
+Thumbs.db
